@@ -1,0 +1,8 @@
+# Os seus trabalhos ficam só no seu computador. Só os dois exemplos vão junto.
+entregas/*
+!entregas/2026-12-26T08-26-15.*
+!entregas/2026-12-26T08-49-36.*
+*.envios.json
+escolhas.json
+desktop.ini
+.DS_Store

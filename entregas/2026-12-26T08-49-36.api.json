@@ -1,0 +1,1 @@
+{"finalidade":"Avisar interessados sobre as novidades do lançamento da câmera Revela","campos":[{"nome":"email","rotulo":"Seu e-mail","tipo":"email","obrigatorio":true,"maximo":120}],"botao":"Quero novidades","sucesso":"Anotado. As novidades da Revela vão para o seu e-mail.","repetido":"Este e-mail já está na lista.","unico":"email"}

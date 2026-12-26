@@ -1,0 +1,82 @@
+ESCRITÓRIO DE AGENTES
+do canal Lipe Prompts (youtube.com/@lipeprompts)
+
+Um escritório em 3D onde agentes de IA recebem um pedido, passam o trabalho
+de mesa em mesa e entregam pronto. O escritório é o motor. A equipe é sua.
+
+
+O QUE VOCÊ PRECISA
+------------------
+1. Node, versão LTS (gratuito): https://nodejs.org
+2. Claude Code (o programa é gratuito, mas precisa de um plano PAGO do Claude,
+   como o Pro. O plano grátis não inclui o Claude Code.)
+3. Só para a equipe de sites: Google Chrome ou Microsoft Edge.
+
+
+INSTALAR
+--------
+1. Instale o Node pelo site, clicando em avançar até o fim.
+
+2. Instale o Claude Code.
+   Windows: abra o PowerShell, cole a linha abaixo e aperte Enter.
+       irm https://claude.ai/install.ps1 | iex
+   Mac e Linux: abra o Terminal, cole a linha abaixo e aperte Enter.
+       curl -fsSL https://claude.ai/install.sh | bash
+
+3. Feche a janela, abra outra e entre na sua conta:
+       claude auth login
+
+4. Extraia esta pasta do arquivo zip. Não abra de dentro do zip.
+
+5. Windows: dois cliques em "Abrir escritorio (Windows).bat".
+   Mac e Linux: no Terminal, dentro da pasta, digite: bash abrir.sh
+
+O escritório abre em http://localhost:4171. Se faltar alguma coisa, ele avisa.
+O Windows pode avisar que não conhece o arquivo. Ele é só texto: abra no Bloco
+de Notas e leia antes, se quiser.
+
+
+TESTAR SEM GASTAR NADA
+----------------------
+Clique em "Repetir". Ele mostra de novo um trabalho que já foi feito. Não usa a
+sua conta. "Acelerar" passa mais rápido.
+
+
+CRIAR A SUA EQUIPE
+------------------
+O jeito fácil: abra o PowerShell ou o Terminal dentro desta pasta, digite
+claude e peça. Por exemplo:
+
+   Crie uma equipe para a minha loja de bolos: atendimento, cardápio,
+   fotos, posts e revisão.
+
+O arquivo CLAUDE.md explica ao Claude como fazer. Depois, recarregue o
+escritório e escolha a equipe nova na lista.
+
+O jeito manual: copie a pasta "equipes/youtube", mude o nome da pasta e edite
+o arquivo equipe.mjs. Está tudo explicado no começo dele.
+
+O nome na parede fica em publico/letreiro.js.
+
+
+BOM SABER
+---------
+- Cada trabalho gasta uma parte do limite do seu plano do Claude, o mesmo das
+  conversas. Em um teste, a equipe de YouTube pesou perto do dobro de pedir
+  tudo em uma conversa só. A equipe de sites gasta muito mais: um site com 3D
+  escreveu cerca de 250 mil tokens.
+- As equipes de texto entregam texto: roteiro, títulos, ideias, planos.
+  Elas não gravam, não editam o vídeo e não publicam nada.
+- A IA erra. Confira antes de usar, principalmente fatos e números.
+- Tudo o que a equipe cria fica na pasta "entregas", no seu computador.
+- O escritório só abre neste computador. Ninguém de fora entra.
+- Nos sites, os contatos do formulário também ficam só na pasta "entregas".
+- Se este computador tiver a variável ANTHROPIC_API_KEY, o Claude Code pode
+  cobrar por uso, fora do plano. O escritório avisa quando ela existir.
+
+
+LICENÇAS
+--------
+three.js: licença MIT (publico/lib/LICENSE).
+Plus Jakarta Sans: SIL Open Font License 1.1 (publico/lib/LICENCA-FONTE.txt).
+Este projeto não tem ligação com a Anthropic.

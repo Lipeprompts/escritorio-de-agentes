@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Escritório de Agentes</title>
+<link rel="icon" href="simbolo.png">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main>
+  <section id="sala" aria-label="Escritório">
+    <canvas id="tela"></canvas>
+    <div id="etiquetas"></div>
+    <figure id="quadro" hidden><figcaption>Quadro da Revisão</figcaption></figure>
+    <div id="zoom" aria-label="Zoom"><button id="mais" type="button" aria-label="Aproximar">+</button><button id="menos" type="button" aria-label="Afastar">−</button><button id="tudo" type="button">Ver tudo</button></div>
+    <div id="gravacao" hidden>Repetição de um trabalho já feito <button id="acelerar" type="button">Acelerar</button></div>
+  </section>
+  <aside>
+    <header><select id="equipes" aria-label="Escolher a equipe"></select><output id="relogio">0:00</output></header>
+    <ul id="equipe"></ul>
+    <section id="aovivo">
+      <h2 id="vivo-titulo">Aguardando um pedido</h2>
+      <pre id="vivo"></pre>
+    </section>
+  </aside>
+  <form id="pedido">
+    <label for="texto">Pedido para a equipe</label>
+    <input id="texto" maxlength="1500" autocomplete="off" required>
+    <button type="submit">Começar</button>
+    <select id="qual" aria-label="Trabalho para repetir"></select>
+    <button type="button" id="repetir" class="leve">Repetir</button>
+  </form>
+</main>
+<div id="aviso" role="alert" hidden><h2 id="aviso-titulo"></h2><p id="aviso-texto"></p><code id="aviso-comando"></code><button id="aviso-fechar" type="button">Entendi</button></div>
+<dialog id="entrega">
+  <header><div><h2 id="h-entrega"></h2><p id="resumo"></p></div>
+    <a id="abrir" target="_blank" rel="noopener">Abrir em outra aba</a><button id="fechar">Voltar ao escritório</button></header>
+  <iframe id="pagina" sandbox="allow-scripts allow-forms allow-same-origin" allow="clipboard-write" title="Trabalho criado pela equipe"></iframe>
+  <form id="ajustar"><label for="ajuste">O que você quer mudar?</label><input id="ajuste" maxlength="1500" autocomplete="off" required placeholder="Exemplo: deixe mais curto e com um começo mais forte"><button type="submit">Pedir ajuste</button></form>
+</dialog>
+<script type="module" src="escritorio.js"></script>
+</body>
+</html>
